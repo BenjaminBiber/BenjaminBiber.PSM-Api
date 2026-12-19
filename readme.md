@@ -100,4 +100,4 @@ var csv = await exportService.BuildCsvAsync(columnIds, cancellationToken);
 
 ## License
 
-MIT
+MIT – see [LICENSE](LICENSE).
